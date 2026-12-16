@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "wonderburger",
+  "version": "${version}",
+  "name": "Wonder Burger",
+  "description": "A mysterious burger that gives you a burst of energy, luck and happy particles!",
+  "authors": ["WonderBurger Team"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.wonderburger.WonderBurgerMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.11.3",
+    "minecraft": "1.16.5",
+    "java": ">=8"
+  }
+}
